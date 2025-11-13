@@ -1,0 +1,163 @@
+/* -----------------------------
+   Global Styles
+----------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    color: #f3f4f6;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a, #9333ea);
+    background-size: 400% 400%;
+    animation: gradientShift 12s ease infinite;
+}
+
+/* Gradient Animation */
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* -----------------------------
+   Sidebar Navigation
+----------------------------- */
+.sidebar {
+    width: 250px;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(12px);
+    padding: 30px 20px;
+    position: fixed;
+    height: 100vh;
+    box-shadow: 5px 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.sidebar h2 {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #f9fafb;
+    margin-bottom: 40px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin: 20px 0;
+}
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: #dbeafe;
+    display: block;
+    font-weight: 500;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li a.active {
+    background: linear-gradient(90deg, #3b82f6, #a855f7);
+    color: #fff;
+    transform: translateX(6px);
+}
+
+/* -----------------------------
+   Main Content Area
+----------------------------- */
+.content {
+    margin-left: 270px;
+    flex: 1;
+    padding: 60px;
+}
+
+section {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+}
+
+/* -----------------------------
+   Intro Section (Home)
+----------------------------- */
+.intro {
+    text-align: center;
+}
+
+.intro img {
+    border-radius: 50%;
+    width: 160px;
+    height: 160px;
+    border: 3px solid #a855f7;
+    margin-bottom: 20px;
+}
+
+.intro h1 {
+    font-size: 2rem;
+    color: #ffffff;
+}
+
+.intro p {
+    color: #e0e7ff;
+    font-size: 1.05rem;
+    margin-top: 10px;
+}
+
+/* -----------------------------
+   Bio-data Table
+----------------------------- */
+.biodata h1 {
+    text-align: center;
+    color: #f9fafb;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.biodata table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.biodata th, .biodata td {
+    text-align: left;
+    padding: 12px 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 1rem;
+}
+
+.biodata th {
+    width: 30%;
+    color: #60a5fa;
+}
+
+/* -----------------------------
+   Responsive Design
+----------------------------- */
+@media (max-width: 900px) {
+    body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        box-shadow: none;
+    }
+
+    .content {
+        margin-left: 0;
+        padding: 20px;
+    }
+}
